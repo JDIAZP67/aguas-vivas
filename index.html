@@ -1,0 +1,2245 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="cielo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADV &amp; Informática — Capacitación en Programación e IA + Proyectos a medida</title>
+  <meta name="description" content="Cursos de programación, bases de datos e IA en clases en vivo por Google Meet, con certificado y asesoría de proyectos de software para tu empresa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=League+Spartan:wght@800&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo-adv.png">
+  <style>
+    :root {
+      --bg-dark: #0a0f1d;
+      --bg-surface: #111827;
+      --bg-card: #162033;
+      --bg-card-hover: #1d2a44;
+      --bg-input: #0a0f1d;
+      --body-bg: radial-gradient(circle at 14% 0%, #0d1830 0%, transparent 46%), #060a14;
+      --header-bg: rgba(6, 10, 20, 0.92);
+      --menu-bg: rgba(15, 23, 39, 0.97);
+      --overlay-soft: rgba(255, 255, 255, 0.03);
+      --overlay-med: rgba(255, 255, 255, 0.06);
+      --overlay-strong: rgba(255, 255, 255, 0.12);
+      --text-soft: #e2e8f0;
+      --label: #cbd5e1;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --accent: #06b6d4;
+      --accent-glow: rgba(6, 182, 212, 0.25);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.08);
+      --heading-grad-1: #ffffff;
+      --heading-grad-2: #7dd3fc;
+      --hero-glow-1: rgba(59, 130, 246, 0.2);
+      --hero-glow-2: rgba(6, 182, 212, 0.16);
+      --card-shadow: none;
+      --watermark-opacity: 0.15;
+      --watermark-filter: none;
+      --menu-active-color: #ffffff;
+      --success: #10b981;
+      --whatsapp: #25d366;
+      --menu-width: 260px;
+      --header-h: 84px;
+    }
+
+    /* ===== TEMAS DE COLOR ===== */
+    html[data-theme="marino"] {
+      --bg-dark: #071a33;
+      --bg-surface: #0b2546;
+      --bg-card: #0f2e55;
+      --bg-card-hover: #143a69;
+      --bg-input: #06182e;
+      --body-bg: radial-gradient(circle at 12% 0%, #0d3057 0%, transparent 46%), radial-gradient(circle at 88% 8%, #0a3a63 0%, transparent 40%), #06182e;
+      --header-bg: rgba(7, 26, 51, 0.92);
+      --menu-bg: rgba(9, 32, 61, 0.97);
+      --overlay-soft: rgba(255, 255, 255, 0.04);
+      --overlay-med: rgba(255, 255, 255, 0.07);
+      --overlay-strong: rgba(255, 255, 255, 0.13);
+      --border: rgba(255, 255, 255, 0.1);
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --accent: #22d3ee;
+      --accent-glow: rgba(34, 211, 238, 0.25);
+      --text-main: #eef5ff;
+      --text-muted: #a7bdd8;
+      --text-soft: #dbe8f8;
+      --label: #c2d6ec;
+      --heading-grad-1: #ffffff;
+      --heading-grad-2: #7dd3fc;
+      --hero-glow-1: rgba(59, 130, 246, 0.24);
+      --hero-glow-2: rgba(34, 211, 238, 0.18);
+      --card-shadow: none;
+      --watermark-opacity: 0.14;
+      --watermark-filter: none;
+    }
+
+    html[data-theme="cielo"] {
+      --bg-dark: #dcefff;
+      --bg-surface: #f4f9ff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #eef6ff;
+      --bg-input: #ffffff;
+      --body-bg:
+        radial-gradient(circle at 12% -8%, rgba(56, 189, 248, 0.35), transparent 46%),
+        radial-gradient(circle at 92% 4%, rgba(147, 197, 253, 0.42), transparent 42%),
+        linear-gradient(180deg, #d5ebff 0%, #eaf6ff 52%, #f4fbff 100%);
+      --header-bg: rgba(220, 239, 255, 0.92);
+      --menu-bg: rgba(248, 252, 255, 0.98);
+      --overlay-soft: rgba(13, 42, 79, 0.04);
+      --overlay-med: rgba(13, 42, 79, 0.07);
+      --overlay-strong: rgba(13, 42, 79, 0.12);
+      --border: rgba(13, 42, 79, 0.14);
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --accent: #0369a1;
+      --accent-glow: rgba(2, 132, 199, 0.22);
+      --text-main: #0b2545;
+      --text-muted: #4b6584;
+      --text-soft: #1e3a5f;
+      --label: #33506f;
+      --heading-grad-1: #0b2545;
+      --heading-grad-2: #0369a1;
+      --hero-glow-1: rgba(56, 189, 248, 0.25);
+      --hero-glow-2: rgba(2, 132, 199, 0.12);
+      --card-shadow: 0 12px 30px rgba(11, 37, 69, 0.08);
+      --watermark-opacity: 0.07;
+      --watermark-filter: invert(1);
+      --menu-active-color: #0b2545;
+    }
+
+    html[data-theme="blanco"] {
+      --bg-dark: #f7f9fc;
+      --bg-surface: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f2f6fb;
+      --bg-input: #ffffff;
+      --body-bg: #f7f9fc;
+      --header-bg: rgba(247, 249, 252, 0.92);
+      --menu-bg: rgba(255, 255, 255, 0.98);
+      --overlay-soft: rgba(15, 23, 42, 0.035);
+      --overlay-med: rgba(15, 23, 42, 0.06);
+      --overlay-strong: rgba(15, 23, 42, 0.1);
+      --border: rgba(15, 23, 42, 0.12);
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent: #0891b2;
+      --accent-glow: rgba(37, 99, 235, 0.18);
+      --text-main: #0f172a;
+      --text-muted: #52627a;
+      --text-soft: #1f2a3d;
+      --label: #334155;
+      --heading-grad-1: #0f172a;
+      --heading-grad-2: #2563eb;
+      --hero-glow-1: rgba(37, 99, 235, 0.1);
+      --hero-glow-2: rgba(8, 145, 178, 0.08);
+      --card-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+      --watermark-opacity: 0.06;
+      --watermark-filter: invert(1);
+      --menu-active-color: #0f172a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--body-bg);
+      color: var(--text-main);
+      transition: background 0.35s ease, color 0.35s ease;
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* TOP BAR */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--header-h);
+      z-index: 1100;
+      background: var(--header-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar {
+      max-width: 1600px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-decoration: none;
+      color: var(--text-main);
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      border-radius: 14px;
+      background: #fff;
+      padding: 4px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+      flex-shrink: 0;
+    }
+    .brand-text { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+    .brand-text strong {
+      display: block;
+      font-family: 'League Spartan', 'Inter', system-ui, sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      color: var(--heading-grad-1);
+      background: linear-gradient(100deg, var(--heading-grad-1), var(--heading-grad-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      white-space: nowrap;
+    }
+    .brand-amp {
+      color: var(--accent);
+      -webkit-text-fill-color: var(--accent);
+    }
+    .brand-eirl {
+      display: inline-block;
+      margin-left: 0.4em;
+      padding: 0.22em 0.55em;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: max(0.34em, 8px);
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      line-height: 1;
+      color: var(--accent);
+      -webkit-text-fill-color: var(--accent);
+      background: var(--overlay-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      vertical-align: 0.32em;
+      white-space: nowrap;
+    }
+    .brand-sub {
+      display: block;
+      margin-top: 0.3rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .brand-eirl-mobile { display: none; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .menu-toggle {
+      display: none;
+      background: var(--overlay-med);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-size: 1.1rem;
+      padding: 0.55rem 0.8rem;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .menu-toggle:hover { background: var(--overlay-strong); }
+
+    /* LAYOUT */
+    .app-shell {
+      padding-top: var(--header-h);
+      min-height: 100vh;
+      display: flex;
+    }
+
+    /* LEFT SIDE MENU */
+    .side-menu {
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      bottom: 0;
+      width: var(--menu-width);
+      background: var(--menu-bg);
+      border-right: 1px solid var(--border);
+      padding: 1.25rem 1rem;
+      overflow-y: auto;
+      z-index: 1050;
+      transition: transform 0.3s ease;
+    }
+    .side-menu-header {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+      padding: 0 0.5rem;
+    }
+    .menu-list { list-style: none; display: grid; gap: 0.45rem; }
+    /* Entrada de las opciones de derecha a izquierda */
+    .menu-list li { animation: menuItemIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .menu-list li:nth-child(1) { animation-delay: 0.05s; }
+    .menu-list li:nth-child(2) { animation-delay: 0.11s; }
+    .menu-list li:nth-child(3) { animation-delay: 0.17s; }
+    .menu-list li:nth-child(4) { animation-delay: 0.23s; }
+    .menu-list li:nth-child(5) { animation-delay: 0.29s; }
+    .menu-list li:nth-child(6) { animation-delay: 0.35s; }
+    .menu-list li:nth-child(7) { animation-delay: 0.41s; }
+    @keyframes menuItemIn {
+      from { opacity: 0; transform: translateX(32px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @media (max-width: 1024px) {
+      .side-menu:not(.open) .menu-list li { animation: none; opacity: 0; transform: translateX(32px); }
+    }
+    .menu-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.85rem 0.9rem;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      border-radius: 12px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.93rem;
+      font-weight: 500;
+      text-align: left;
+      transition: all 0.2s;
+    }
+    .menu-item:hover {
+      background: var(--overlay-med);
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+    .menu-item.active {
+      background: linear-gradient(135deg, rgba(59,130,246,0.22), rgba(6,182,212,0.16));
+      color: var(--menu-active-color);
+      border-color: rgba(6,182,212,0.35);
+      box-shadow: 0 6px 18px rgba(6,182,212,0.08);
+    }
+    .menu-icon {
+      width: 32px; height: 32px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--overlay-med);
+      border-radius: 9px;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .menu-item.active .menu-icon { background: rgba(6,182,212,0.18); }
+    .menu-label { flex: 1; }
+    .menu-arrow { color: var(--text-muted); font-size: 0.8rem; transition: transform 0.2s; }
+    .menu-item.active .menu-arrow { color: var(--accent); transform: translateX(3px); }
+
+    .menu-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 1rem 0;
+    }
+    .menu-quick-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 0 0 0.75rem;
+      padding: 0 0.5rem;
+    }
+    .quick-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.75rem 0.9rem;
+      margin-bottom: 0.5rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--overlay-soft);
+      color: var(--text-soft);
+      font: inherit;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: left;
+    }
+    .quick-btn:hover { background: rgba(59,130,246,0.12); border-color: rgba(59,130,246,0.35); color: var(--text-main); }
+    .quick-btn.whatsapp { background: rgba(37,211,102,0.1); border-color: rgba(37,211,102,0.25); }
+    .quick-btn.whatsapp:hover { background: rgba(37,211,102,0.18); }
+
+    .menu-contact {
+      margin-top: 1.25rem;
+      padding: 1rem;
+      background: var(--overlay-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .menu-contact strong { display: block; color: var(--text-main); margin-bottom: 0.35rem; font-size: 0.86rem; }
+    .menu-contact a { color: var(--accent); text-decoration: none; }
+
+    /* MAIN STAGE (SLIDER) */
+    .main-stage {
+      flex: 1;
+      margin-left: var(--menu-width);
+      min-width: 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .slide-viewport {
+      overflow: hidden;
+      width: 100%;
+      min-height: calc(100vh - var(--header-h));
+    }
+    .slide-track {
+      display: flex;
+      width: 100%;
+      /* Transición más lenta y suave entre secciones */
+      transition: transform 1.05s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+    .slide-panel {
+      position: relative;
+      overflow: hidden;
+      min-width: 100%;
+      width: 100%;
+      padding: 2rem 1.5rem 3rem;
+      opacity: 0.45;
+      transform: scale(0.985);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+    .slide-panel.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .panel-inner { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; }
+
+    /* WATERMARK (logo de fondo por página) */
+    .watermark {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+      user-select: none;
+      background: url('logo-watermark.png') center / contain no-repeat;
+      opacity: var(--watermark-opacity);
+      filter: var(--watermark-filter);
+    }
+    #panel-0 .watermark { width: 520px; height: 520px; bottom: -190px; left: -90px; }
+    #panel-1 .watermark { width: 540px; height: 540px; bottom: -210px; right: -90px; }
+    #panel-2 .watermark { width: 520px; height: 520px; bottom: -200px; left: -80px; }
+    #panel-3 .watermark { width: 540px; height: 540px; bottom: -210px; right: -80px; }
+    #panel-4 .watermark { width: 520px; height: 520px; bottom: -200px; left: -90px; }
+    #panel-5 .watermark { width: 540px; height: 540px; bottom: -210px; right: -90px; }
+    #panel-dash .watermark { width: 520px; height: 520px; bottom: -200px; left: -90px; }
+
+    /* PANEL TOP BAR */
+    .panel-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      align-items: center;
+      gap: 2rem;
+      margin-bottom: 1.75rem;
+    }
+    .panel-head-copy { min-width: 0; }
+    .panel-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.15rem; }
+    .panel-visual {
+      position: relative;
+      margin: 0;
+      height: 220px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      background: var(--bg-card);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+    .panel-visual:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .panel-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.01);
+      filter: saturate(1.06) contrast(1.03);
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .panel-visual:hover img { transform: scale(1.08); }
+    .panel-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(2, 6, 23, 0.02) 35%, rgba(2, 6, 23, 0.58) 100%);
+      pointer-events: none;
+    }
+    .panel-visual-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.32rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(2, 6, 23, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .panel-visual .shine {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.22) 50%, transparent 65%);
+      transform: translateX(-120%);
+      transition: transform 0.85s ease;
+    }
+    .panel-visual:hover .shine { transform: translateX(120%); }
+    .panel-breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+    }
+    .panel-breadcrumb span { color: var(--accent); font-weight: 600; }
+    .panel-title {
+      font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 0.6rem;
+    }
+    .panel-title .accent { color: var(--accent); }
+    .panel-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 720px;
+    }
+    .panel-nav-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.9rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    /* COMMON */
+    .section-tag {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.35);
+    }
+    .btn-outline {
+      background: var(--overlay-soft);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: var(--overlay-med); }
+    .btn-whatsapp { background: var(--whatsapp); color: #062814; font-weight: 700; }
+    .btn-sm { padding: 0.6rem 1rem; font-size: 0.86rem; width: 100%; }
+
+    /* HERO PANEL */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 2rem;
+      align-items: stretch;
+    }
+    .hero-main {
+      background:
+        radial-gradient(circle at 18% 20%, var(--hero-glow-1), transparent 42%),
+        radial-gradient(circle at 82% 25%, var(--hero-glow-2), transparent 40%),
+        var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 2.2rem;
+    }
+    .hero-main h1 {
+      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 0.9rem;
+      font-weight: 800;
+    }
+    .hero-main h1 .grad {
+      background: linear-gradient(to right, var(--heading-grad-1), var(--heading-grad-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-subtitle { color: var(--accent); font-weight: 600; margin-bottom: 0.9rem; font-size: 1.05rem; }
+    .hero-desc { color: var(--text-muted); margin-bottom: 1.5rem; max-width: 640px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.5rem; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; color: var(--text-muted); font-size: 0.88rem; }
+
+    .hero-side { display: grid; gap: 1rem; }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .stat-num {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--accent);
+      min-width: 70px;
+    }
+    .stat-label { color: var(--text-muted); font-size: 0.9rem; line-height: 1.35; }
+
+    /* CARDS / GRIDS */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.6rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: rgba(6, 182, 212, 0.4); }
+    .card-icon { font-size: 1.9rem; margin-bottom: 0.7rem; }
+    .card-tag { color: var(--accent); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.55rem; }
+    .card p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1rem; }
+    .check-list { list-style: none; display: grid; gap: 0.5rem; margin-bottom: 1.2rem; }
+    .check-list li { color: var(--text-soft); font-size: 0.9rem; }
+
+    /* COURSES */
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .course-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .course-card:hover { transform: translateY(-4px); border-color: rgba(59, 130, 246, 0.5); }
+    .course-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; }
+    .course-emoji { font-size: 1.75rem; }
+    .course-badge {
+      font-size: 0.72rem;
+      background: rgba(6, 182, 212, 0.14);
+      color: var(--accent);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      text-align: right;
+    }
+    .course-card h3 { font-size: 1.08rem; margin-bottom: 0.55rem; }
+    .course-card p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .course-meta { border-top: 1px solid var(--border); padding-top: 0.85rem; margin-bottom: 0.9rem; font-size: 0.85rem; }
+    .course-duration { color: var(--text-muted); display: block; margin-bottom: 0.25rem; }
+    .course-price { font-weight: 700; color: var(--text-main); }
+
+    /* PROJECTS */
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; margin-bottom: 1.5rem; }
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.45rem;
+    }
+    .project-card .icon { font-size: 1.7rem; margin-bottom: 0.6rem; }
+    .project-card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .project-card p { color: var(--text-muted); font-size: 0.9rem; }
+    .cta-banner {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, rgba(59,130,246,0.12), rgba(6,182,212,0.1));
+      border: 1px solid rgba(6,182,212,0.25);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .cta-banner h3 { font-size: 1.15rem; margin-bottom: 0.25rem; }
+    .cta-banner p { color: var(--text-muted); font-size: 0.9rem; }
+
+    /* AULA VIRTUAL */
+    .meet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+    .meet-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+    }
+    .meet-card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+    .meet-card p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.1rem; }
+    .meet-input-group { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+    .meet-input-group input {
+      flex: 1 1 200px;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-input);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+    .meet-input-group input:focus {
+      outline: none;
+      border-color: rgba(6,182,212,0.6);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    /* ABOUT / TESTIMONIALS */
+    .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+    .about-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.7rem;
+    }
+    .about-card h3 { margin-bottom: 0.6rem; font-size: 1.15rem; }
+    .about-card p { color: var(--text-muted); font-size: 0.93rem; }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.1rem; }
+    .testimonial-card {
+      background: var(--overlay-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    .testimonial-card p { font-style: italic; color: var(--text-soft); margin-bottom: 0.85rem; font-size: 0.93rem; }
+    .testimonial-card cite { font-style: normal; color: var(--accent); font-weight: 600; font-size: 0.86rem; }
+
+    /* CONTACT */
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
+    .contact-info { display: grid; gap: 0.9rem; align-content: start; }
+    .contact-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+    }
+    .contact-item strong { display: block; font-size: 0.93rem; margin-bottom: 0.2rem; }
+    .contact-item a, .contact-item span { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
+    .contact-item a:hover { color: var(--accent); }
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+    }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { display: block; font-size: 0.86rem; margin-bottom: 0.35rem; color: var(--label); }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 0.95rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-input);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: rgba(6,182,212,0.6);
+      box-shadow: 0 0 0 3px rgba(6,182,212,0.08);
+    }
+
+    /* DASHBOARD / VENTAS */
+    .dash-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .dash-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .dash-kpi:hover { transform: translateY(-4px); border-color: rgba(6,182,212,0.45); }
+    .dash-kpi .kpi-icon { font-size: 1.25rem; }
+    .dash-kpi .kpi-num { font-size: 1.75rem; font-weight: 800; color: var(--accent); line-height: 1.05; }
+    .dash-kpi .kpi-label { color: var(--text-muted); font-size: 0.85rem; }
+    .dash-kpi .kpi-trend { font-size: 0.76rem; font-weight: 600; color: var(--success); }
+
+    .dash-panels { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.25rem; margin-bottom: 1.5rem; }
+    .dash-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+    .dash-card h3 { font-size: 1.08rem; margin-bottom: 0.25rem; }
+    .dash-card .dash-sub { color: var(--text-muted); font-size: 0.84rem; margin-bottom: 1.2rem; }
+    .dash-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 0.7rem;
+      height: 190px;
+      padding-top: 0.5rem;
+      padding-bottom: 1.4rem;
+    }
+    .dash-bar-col { position: relative; flex: 1; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+    .dash-bar {
+      width: 70%;
+      max-width: 34px;
+      border-radius: 8px 8px 4px 4px;
+      background: linear-gradient(180deg, var(--accent), var(--primary));
+      box-shadow: 0 6px 16px var(--accent-glow);
+      animation: barGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+      transform-origin: bottom;
+    }
+    .dash-bar-col span { position: absolute; bottom: -1.25rem; left: 0; right: 0; text-align: center; font-size: 0.72rem; color: var(--text-muted); }
+    @keyframes barGrow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    .dash-list { display: grid; gap: 0.95rem; }
+    .dash-list-item { display: flex; flex-direction: column; gap: 0.35rem; }
+    .dash-list-item .row { display: flex; justify-content: space-between; font-size: 0.86rem; }
+    .dash-list-item .row strong { color: var(--text-main); font-weight: 600; }
+    .dash-list-item .row span { color: var(--text-muted); }
+    .progress { height: 8px; border-radius: 999px; background: var(--overlay-med); overflow: hidden; }
+    .progress > i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--primary), var(--accent)); }
+    .dash-note { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.9rem; }
+
+    .plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+    .plan-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .plan-card:hover { transform: translateY(-5px); border-color: rgba(6,182,212,0.5); }
+    .plan-card.featured { border-color: var(--accent); box-shadow: 0 14px 36px var(--accent-glow); }
+    .plan-flag { position: absolute; top: -11px; right: 18px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; font-size: 0.68rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px; letter-spacing: 0.04em; }
+    .plan-card h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+    .plan-price { font-size: 1.75rem; font-weight: 800; color: var(--accent); margin: 0.35rem 0 0.85rem; }
+    .plan-price small { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
+    .plan-card ul { list-style: none; display: grid; gap: 0.5rem; margin-bottom: 1.2rem; }
+    .plan-card li { color: var(--text-soft); font-size: 0.87rem; }
+    .plan-card .btn { margin-top: auto; width: 100%; }
+
+    @media (max-width: 860px) {
+      .dash-panels { grid-template-columns: 1fr; }
+    }
+
+    /* SELECTOR DE TEMA */
+    .theme-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+    .theme-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 0.65rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--overlay-soft);
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s;
+    }
+    .theme-btn:hover { color: var(--text-main); border-color: var(--accent); }
+    .theme-btn.active { color: var(--text-main); border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-glow); background: var(--overlay-med); }
+    .theme-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--border); flex-shrink: 0; }
+    .dot-negro { background: linear-gradient(135deg, #0a0f1d, #1d2a44); }
+    .dot-marino { background: linear-gradient(135deg, #071a33, #1d4ed8); }
+    .dot-cielo { background: linear-gradient(135deg, #dff2ff, #38bdf8); }
+    .dot-blanco { background: linear-gradient(135deg, #ffffff, #e2e8f0); }
+
+    /* SOMBRAS SUAVES PARA TEMAS CLAROS */
+    .hero-main, .card, .course-card, .project-card, .meet-card, .about-card,
+    .contact-item, .form-card, .stat-card, .modal, .testimonial-card,
+    .cta-banner { box-shadow: var(--card-shadow); }
+
+    /* MODALS */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 2000;
+    }
+    .modal-backdrop.active { display: flex; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .modal {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      max-width: 520px;
+      width: 100%;
+      padding: 1.75rem;
+      max-height: 90vh;
+      overflow-y: auto;
+      animation: modalIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes modalIn { from { transform: translateY(18px) scale(0.97); opacity: 0; } to { transform: none; opacity: 1; } }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.85rem;
+    }
+    .modal-header h3 { font-size: 1.2rem; }
+    .modal-header small { color: var(--text-muted); display: block; margin-top: 0.25rem; font-size: 0.84rem; }
+    .modal-close {
+      background: var(--overlay-med);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 1.3rem;
+      line-height: 1;
+      width: 34px; height: 34px;
+      border-radius: 9px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-close:hover { color: var(--text-main); background: var(--overlay-strong); }
+    .pay-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 1rem 0; }
+    .pay-buttons-3 { grid-template-columns: repeat(3, 1fr); }
+    .btn-culqi { background: #7c3aed; color: #fff; }
+    .btn-yape { background: linear-gradient(135deg, #6d28d9, #9333ea); color: #fff; }
+    .btn-plin { background: linear-gradient(135deg, #0f9d8a, #10b981); color: #fff; }
+    .btn-paypal { background: #0070ba; color: #fff; }
+    .pay-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 0.85rem;
+    }
+    .pay-info {
+      display: none;
+      margin: 0.85rem 0 0;
+      padding: 0.85rem;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      background: var(--overlay-soft);
+    }
+    .pay-info.show { display: block; animation: fadeIn 0.2s ease; }
+    .pay-info p { font-size: 0.84rem; color: var(--text-muted); margin-bottom: 0.55rem; }
+    .pay-info p:last-child { margin-bottom: 0; }
+    .pay-info strong { color: var(--text-main); }
+    .pay-info-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.65rem; }
+    .pay-info .btn-sm { padding: 0.55rem 0.6rem; font-size: 0.76rem; }
+
+    /* FLOATING WHATSAPP */
+    .wa-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #062814;
+      font-weight: 700;
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+      z-index: 1000;
+      font-size: 0.9rem;
+      transition: right 0.3s ease;
+    }
+    .wa-float:hover { transform: translateY(-2px); }
+
+    /* ============================= */
+    /* MENÚ DERECHO: FORMULARIOS RÁPIDOS */
+    /* ============================= */
+    .form-menu-backdrop {
+      position: fixed;
+      inset: var(--header-h) 0 0 0;
+      background: rgba(2, 6, 23, 0.55);
+      backdrop-filter: blur(3px);
+      z-index: 1058;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .form-menu-backdrop.show { opacity: 1; visibility: visible; }
+
+    .form-menu {
+      position: fixed;
+      top: var(--header-h);
+      right: 0;
+      bottom: 0;
+      width: 360px;
+      max-width: 92vw;
+      background: var(--menu-bg);
+      border-left: 1px solid var(--border);
+      box-shadow: -24px 0 60px rgba(0, 0, 0, 0.35);
+      z-index: 1060;
+      transform: translateX(105%);
+      transition: transform 0.42s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      padding: 1.1rem;
+      overflow-y: auto;
+    }
+    .form-menu.open { transform: translateX(0); }
+    .form-menu-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .form-menu-header strong { display: block; font-size: 1.05rem; }
+    .form-menu-header small { display: block; color: var(--text-muted); font-size: 0.78rem; margin-top: 0.2rem; }
+    .form-menu-close {
+      background: var(--overlay-med);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 1.25rem;
+      line-height: 1;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .form-menu-close:hover { color: var(--text-main); background: var(--overlay-strong); }
+    .form-menu-list { display: grid; gap: 0.55rem; }
+    .form-menu-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      width: 100%;
+      padding: 0.8rem 0.85rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--overlay-soft);
+      color: var(--text-main);
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+    .form-menu-item:hover {
+      background: var(--overlay-med);
+      border-color: rgba(6, 182, 212, 0.45);
+      transform: translateX(-3px);
+    }
+    .form-menu-item .fi-icon {
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--overlay-med);
+      border-radius: 10px;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .form-menu-item .fi-text { flex: 1; min-width: 0; }
+    .form-menu-item strong { display: block; font-size: 0.9rem; line-height: 1.15; }
+    .form-menu-item small { display: block; color: var(--text-muted); font-size: 0.75rem; margin-top: 0.15rem; line-height: 1.25; }
+    .form-menu-item .fi-arrow { color: var(--accent); font-size: 0.9rem; flex-shrink: 0; }
+    .form-menu-item.whatsapp { background: rgba(37, 211, 102, 0.1); border-color: rgba(37, 211, 102, 0.25); }
+    .form-menu-item.whatsapp:hover { background: rgba(37, 211, 102, 0.18); }
+
+    /* Botón flotante que abre el menú derecho */
+    .form-launch {
+      position: fixed;
+      right: 20px;
+      bottom: 78px;
+      z-index: 1000;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      font-size: 0.84rem;
+      box-shadow: 0 12px 26px var(--accent-glow);
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .form-launch:hover { transform: translateY(-2px); box-shadow: 0 16px 30px var(--accent-glow); }
+
+    /* MOBILE OVERLAY */
+    .menu-backdrop {
+      position: fixed;
+      inset: var(--header-h) 0 0 0;
+      background: rgba(2,6,23,0.6);
+      backdrop-filter: blur(3px);
+      z-index: 1040;
+      display: none;
+    }
+
+    /* RESPONSIVE */
+    @media (min-width: 1025px) {
+      .menu-toggle { display: none; }
+    }
+    @media (max-width: 1024px) {
+      :root { --menu-width: 285px; }
+      .menu-toggle { display: inline-flex; align-items: center; }
+      .side-menu { transform: translateX(-100%); box-shadow: 20px 0 50px rgba(0,0,0,0.4); }
+      .side-menu.open { transform: translateX(0); }
+      .main-stage { margin-left: 0; }
+      .wa-float { right: 20px; }
+      .menu-backdrop.show { display: block; }
+    }
+    @media (max-width: 900px) {
+      .panel-top { grid-template-columns: 1fr; gap: 1.25rem; }
+      .panel-visual { height: 200px; }
+    }
+    @media (max-width: 760px) {
+      :root { --header-h: 76px; }
+      .brand-logo { width: 54px; height: 54px; }
+      .brand-text strong { font-size: 1.45rem; }
+      .brand-sub { font-size: 0.6rem; letter-spacing: 0.02em; }
+      .watermark { width: 280px !important; height: 280px !important; top: -70px !important; right: -70px !important; bottom: auto !important; left: auto !important; opacity: var(--watermark-opacity); }
+      .topbar { padding: 0.65rem 1rem; }
+      .slide-panel { padding: 1.5rem 1rem 2.5rem; }
+      .hero-main { padding: 1.6rem; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .panel-top { grid-template-columns: 1fr; gap: 1.25rem; }
+      .panel-visual { height: 190px; }
+      .pay-buttons { grid-template-columns: 1fr; }
+      .panel-nav-hint { display: none; }
+      .wa-float { padding: 0.7rem 1rem; font-size: 0.82rem; bottom: 14px; right: 14px; }
+      .form-menu { width: 340px; }
+      .form-launch { padding: 0.65rem 0.9rem; font-size: 0.8rem; bottom: 70px; right: 14px; }
+    }
+    /* Encabezado compacto: el logo grande no choca con los botones en móvil */
+    @media (max-width: 620px) {
+      :root { --header-h: 67px; }
+      .topbar { padding: 0.6rem 0.7rem; gap: 0.5rem; }
+      .brand { gap: 0.5rem; }
+      .brand-logo { width: 46px; height: 46px; border-radius: 11px; padding: 3px; }
+      .brand-text strong { font-size: 1.12rem; }
+      .brand-sub { font-size: 0.56rem; letter-spacing: 0.01em; }
+      .mat-label { display: none; }
+      .topbar-actions { gap: 0.4rem; }
+      .topbar-actions .btn-sm { padding: 0.5rem 0.62rem; font-size: 0.74rem; }
+    }
+    /* ===== AJUSTES FINOS PARA 360 px: formularios y colores en una pantalla ===== */
+    @media (max-width: 420px) {
+      .topbar { padding: 0.6rem 0.6rem; }
+      .menu-toggle { padding: 0.5rem 0.7rem; font-size: 1rem; }
+      .brand-eirl { display: none; }
+      .brand-eirl-mobile {
+        display: inline-block;
+        margin-right: 0.55em;
+        padding-right: 0.55em;
+        border-right: 1px solid currentColor;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        opacity: 0.9;
+      }
+      .pay-buttons-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; }
+      .pay-buttons-3 .btn { padding: 0.55rem 0.3rem; font-size: 0.74rem; gap: 0.3rem; }
+      .pay-info-actions { grid-template-columns: 1fr; }
+
+      /* Menú lateral compacto: opciones, formularios y colores sin desplazar */
+      .side-menu { top: var(--header-h); width: min(88vw, 330px); padding: 0.75rem 0.7rem 1rem; }
+      .side-menu-header { font-size: 0.68rem; margin-bottom: 0.5rem; padding: 0 0.25rem; }
+      .menu-list { grid-template-columns: 1fr 1fr; gap: 0.3rem; }
+      .menu-list li:last-child { grid-column: 1 / -1; }
+      .menu-item { padding: 0.42rem 0.45rem; gap: 0.45rem; font-size: 0.78rem; border-radius: 9px; line-height: 1.1; }
+      .menu-icon { width: 24px; height: 24px; font-size: 0.8rem; border-radius: 7px; }
+      .menu-arrow { display: none; }
+      .menu-divider { margin: 0.55rem 0; }
+      .menu-quick-title { font-size: 0.64rem; margin: 0 0 0.4rem; padding: 0 0.25rem; }
+      .quick-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; }
+      .quick-btn { margin-bottom: 0; padding: 0.42rem 0.45rem; font-size: 0.7rem; gap: 0.35rem; border-radius: 8px; line-height: 1.15; min-height: 34px; }
+      .theme-grid { grid-template-columns: repeat(4, 1fr); gap: 0.3rem; }
+      .theme-btn { flex-direction: column; justify-content: center; text-align: center; gap: 0.25rem; padding: 0.4rem 0.15rem; font-size: 0.64rem; }
+      .theme-dot { width: 16px; height: 16px; }
+      .menu-contact { display: none; }
+      .menu-backdrop { inset: var(--header-h) 0 0 0; }
+
+      /* Contenido de los paneles */
+      .slide-viewport { min-height: calc(100vh - var(--header-h)); }
+      .slide-panel { padding: 1rem 0.85rem 2rem; }
+      .panel-title { font-size: 1.5rem; }
+      .panel-desc { font-size: 0.88rem; }
+      .panel-top { gap: 0.9rem; margin-bottom: 1.1rem; }
+      .panel-visual { height: 165px; }
+      .panel-actions { gap: 0.5rem; }
+      .panel-actions .btn { width: 100%; padding: 0.7rem 1rem; font-size: 0.86rem; }
+      .hero-main { padding: 1.1rem; }
+      .form-card { padding: 1rem; }
+      .modal { padding: 1rem; border-radius: 14px; max-height: 92vh; }
+      .modal-header h3 { font-size: 1.05rem; }
+      .wa-float { padding: 0.6rem 0.85rem; font-size: 0.74rem; bottom: 12px; right: 12px; }
+      .form-menu { top: var(--header-h); width: min(90vw, 330px); padding: 0.9rem 0.8rem; }
+      .form-menu-backdrop { inset: var(--header-h) 0 0 0; }
+      .form-menu-header strong { font-size: 0.98rem; }
+      .form-menu-item { padding: 0.62rem 0.65rem; gap: 0.55rem; }
+      .form-menu-item .fi-icon { width: 30px; height: 30px; font-size: 0.9rem; }
+      .form-menu-item strong { font-size: 0.84rem; }
+      .form-menu-item small { font-size: 0.7rem; }
+      .form-launch { bottom: 62px; right: 12px; padding: 0.55rem 0.8rem; font-size: 0.74rem; }
+
+      /* Dashboard compacto */
+      .dash-bars { height: 150px; padding-bottom: 1.2rem; }
+      .dash-bar-col span { font-size: 0.62rem; bottom: -1.1rem; }
+      .plan-price { font-size: 1.5rem; }
+    }
+    @media (max-width: 350px) {
+      :root { --header-h: 72px; }
+      .brand-text strong { font-size: 1rem; }
+      .brand-sub { font-size: 0.52rem; letter-spacing: 0.01em; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header>
+    <div class="topbar">
+      <a href="#" class="brand" onclick="goToSlide(0); return false;">
+        <img src="logo-adv.png" alt="Logo ADV Informática" class="brand-logo">
+        <div class="brand-text">
+          <strong>ADV <span class="brand-amp">&amp;</span> Informática<span class="brand-eirl">E.I.R.L.</span></strong>
+          <span class="brand-sub"><span class="brand-eirl-mobile">E.I.R.L.</span>Capacitación / Proyectos / Desarrollo con IA</span>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button class="btn btn-primary btn-sm" style="width:auto;" aria-label="Matricúlate" onclick="openEnrollModal('Curso de Programación / IA')">🚀 <span class="mat-label">Matricúlate</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de opciones" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+
+    <!-- MENÚ LATERAL IZQUIERDO -->
+    <aside class="side-menu" id="sideMenu" aria-label="Menú de opciones">
+      <div class="side-menu-header">Menú de opciones</div>
+      <ul class="menu-list" id="menuList">
+        <li><button class="menu-item active" data-slide="0" onclick="goToSlide(0)"><span class="menu-icon">🏠</span><span class="menu-label">Inicio</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="1" onclick="goToSlide(1)"><span class="menu-icon">📊</span><span class="menu-label">Dashboard</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="2" onclick="goToSlide(2)"><span class="menu-icon">🎓</span><span class="menu-label">Cursos</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="3" onclick="location.href='./proyectos/index.html'"><span class="menu-icon">🛠️</span><span class="menu-label">Proyectos</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="4" onclick="goToSlide(4)"><span class="menu-icon">📹</span><span class="menu-label">Aula Virtual</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="5" onclick="goToSlide(5)"><span class="menu-icon">🏢</span><span class="menu-label">Nosotros</span><span class="menu-arrow">→</span></button></li>
+        <li><button class="menu-item" data-slide="6" onclick="goToSlide(6)"><span class="menu-icon">✉️</span><span class="menu-label">Contacto</span><span class="menu-arrow">→</span></button></li>
+      </ul>
+
+      <div class="menu-divider"></div>
+      <button class="quick-btn" onclick="openFormMenu()"><span>📝</span> Formularios rápidos <span style="margin-left:auto; color:var(--accent);">→</span></button>
+
+      <div class="menu-divider"></div>
+      <p class="menu-quick-title">Tema visual</p>
+      <div class="theme-grid" role="group" aria-label="Seleccionar tema de colores">
+        <button class="theme-btn" data-theme-option="negro" onclick="setTheme('negro')"><span class="theme-dot dot-negro"></span> Negro</button>
+        <button class="theme-btn" data-theme-option="marino" onclick="setTheme('marino')"><span class="theme-dot dot-marino"></span> Marino</button>
+        <button class="theme-btn active" data-theme-option="cielo" onclick="setTheme('cielo')"><span class="theme-dot dot-cielo"></span> Cielo</button>
+        <button class="theme-btn" data-theme-option="blanco" onclick="setTheme('blanco')"><span class="theme-dot dot-blanco"></span> Blanco</button>
+      </div>
+      <a class="quick-btn" href="temas.html" style="text-decoration:none; margin-top:0.5rem;"><span>🎨</span> Ver galería de temas</a>
+
+      <div class="menu-contact">
+        <strong>¿Necesitas ayuda?</strong>
+        <a href="https://wa.me/51908644688" target="_blank" rel="noopener">💬 WhatsApp Perú</a><br>
+        <a href="https://wa.me/17023726855" target="_blank" rel="noopener">💬 WhatsApp EE. UU.</a><br>
+        <a href="mailto:contacto@advinformaticaperu.com">✉️ contacto@advinformaticaperu.com</a>
+      </div>
+    </aside>
+
+    <!-- MENÚ DERECHO: FORMULARIOS RÁPIDOS -->
+    <div class="form-menu-backdrop" id="formMenuBackdrop" onclick="closeFormMenu()"></div>
+    <aside class="form-menu" id="formMenu" aria-label="Formularios rápidos" aria-hidden="true">
+      <div class="form-menu-header">
+        <div>
+          <strong>Formularios rápidos</strong>
+          <small>Elige una opción para abrir el formulario</small>
+        </div>
+        <button class="form-menu-close" onclick="closeFormMenu()" aria-label="Cerrar formularios">×</button>
+      </div>
+      <div class="form-menu-list">
+        <button class="form-menu-item" onclick="chooseForm('enroll')">
+          <span class="fi-icon">📝</span>
+          <span class="fi-text"><strong>Matrícula / Inscripción</strong><small>Reserva tu vacante en un curso</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item" onclick="chooseForm('quote')">
+          <span class="fi-icon">📋</span>
+          <span class="fi-text"><strong>Solicitar cotización</strong><small>Pide precio para tu proyecto</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item" onclick="chooseForm('aula')">
+          <span class="fi-icon">📹</span>
+          <span class="fi-text"><strong>Solicitar link de aula</strong><small>Accede a tu clase virtual</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item" onclick="chooseForm('contact')">
+          <span class="fi-icon">💬</span>
+          <span class="fi-text"><strong>Enviar consulta</strong><small>Escríbenos y te respondemos</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item" onclick="chooseForm('terms')">
+          <span class="fi-icon">📄</span>
+          <span class="fi-text"><strong>Términos y condiciones</strong><small>Revisa las condiciones del servicio</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item" onclick="chooseForm('privacy')">
+          <span class="fi-icon">🔒</span>
+          <span class="fi-text"><strong>Política de privacidad</strong><small>Conoce cómo cuidamos tus datos</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+        <button class="form-menu-item whatsapp" onclick="chooseForm('whatsapp')">
+          <span class="fi-icon">💚</span>
+          <span class="fi-text"><strong>Elegir WhatsApp</strong><small>Perú o Estados Unidos</small></span>
+          <span class="fi-arrow">→</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="menu-backdrop" id="menuBackdrop" onclick="toggleMenu(false)"></div>
+
+    <!-- CONTENIDO CON DESPLAZAMIENTO VISUAL -->
+    <main class="main-stage">
+      <div class="slide-viewport">
+        <div class="slide-track" id="slideTrack">
+
+          <!-- PANEL 0: INICIO -->
+          <section class="slide-panel active" id="panel-0" aria-label="Inicio">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">🏠 Inicio <span>/ Resumen general</span></div>
+                  <h1 class="panel-title">Capacítate en <span class="accent">Programación e IA</span></h1>
+                  <p class="panel-desc">Cursos en vivo, aula virtual y proyectos a medida. Más de 20 años formando profesionales en Perú y EE. UU.</p>
+                  <div class="panel-actions">
+                    <div class="panel-nav-hint">➡️ Usa el menú de la izquierda</div>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/inicio.jpg" alt="Espacio de trabajo con programación y tecnología">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">🏠 Inicio · Tecnología y formación</figcaption>
+                </figure>
+              </div>
+
+              <div class="hero-grid">
+                <div class="hero-main">
+                  <span class="section-tag">Más de 20 años formando profesionales</span>
+                  <h1><span class="grad">Formamos a los profesionales que el futuro necesita</span></h1>
+                  <p class="hero-subtitle">Cursos en vivo · Aula virtual · Proyectos a medida</p>
+                  <p class="hero-desc">Aprende programación, bases de datos e inteligencia artificial con clases en vivo por Google Meet, certificado incluido y asesoría para tus proyectos de software.</p>
+                  <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="goToSlide(2)">💻 Ver cursos</button>
+                    <a class="btn btn-outline" href="./proyectos/index.html">Ver demos</a><a class="btn btn-outline" href="https://verval.pages.dev/" target="_blank" rel="noopener">Abrir VERVAL ↗</a><a class="btn btn-outline" href="https://aguas-vivas.juliodiaz1167.workers.dev/" target="_blank" rel="noopener">Abrir Aguas Vivas ↗</a>
+                    <button class="btn btn-outline" onclick="openModal('quoteModal')">📋 Solicitar cotización</button>
+                    <button class="btn btn-outline" onclick="openEnrollModal('Curso de Programación / IA')">🎓 Matricularme</button>
+                  </div>
+                  <div class="hero-badges">
+                    <span>📹 Clases en vivo por Meet</span>
+                    <span>💳 Yape · Plin · Culqi · PayPal</span>
+                    <span>🎓 Certificado incluido</span>
+                  </div>
+                </div>
+                <div class="hero-side">
+                  <div class="stat-card"><span class="stat-num">20+</span><span class="stat-label">Años de experiencia</span></div>
+                  <div class="stat-card"><span class="stat-num">8</span><span class="stat-label">Cursos de programación e IA</span></div>
+                  <div class="stat-card"><span class="stat-num">500+</span><span class="stat-label">Estudiantes capacitados</span></div>
+                  <div class="stat-card"><span class="stat-num">120+</span><span class="stat-label">Proyectos desarrollados</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL DASHBOARD: VENTAS -->
+          <section class="slide-panel" id="panel-dash" aria-label="Dashboard de ventas">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">📊 Dashboard <span>/ Ventas y crecimiento</span></div>
+                  <h1 class="panel-title">Haz crecer tu negocio con <span class="accent">nuestra página web</span></h1>
+                  <p class="panel-desc">Un vistazo claro a los resultados: más alumnos, más proyectos y una gestión pensada para vender mejor.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-primary" onclick="openModal('quoteModal')">🚀 Quiero vender más</button>
+                    <button class="btn btn-outline" onclick="goToSlide(2)">🎓 Ver cursos</button>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/dashboard.jpg" alt="Panel de analítica y ventas en una laptop">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">📊 Dashboard de ventas</figcaption>
+                </figure>
+              </div>
+
+              <div class="dash-grid">
+                <div class="dash-kpi"><span class="kpi-icon">👨‍🎓</span><span class="kpi-num">500+</span><span class="kpi-label">Estudiantes capacitados</span><span class="kpi-trend">▲ +18% este año</span></div>
+                <div class="dash-kpi"><span class="kpi-icon">🧾</span><span class="kpi-num">1,240</span><span class="kpi-label">Matrículas / ventas</span><span class="kpi-trend">▲ +24%</span></div>
+                <div class="dash-kpi"><span class="kpi-icon">💰</span><span class="kpi-num">S/ 96k</span><span class="kpi-label">Ingresos (demo)</span><span class="kpi-trend">▲ +31%</span></div>
+                <div class="dash-kpi"><span class="kpi-icon">⭐</span><span class="kpi-num">4.9</span><span class="kpi-label">Satisfacción</span><span class="kpi-trend">98% recomiendan</span></div>
+              </div>
+
+              <div class="dash-panels">
+                <div class="dash-card">
+                  <h3>📈 Crecimiento de ventas</h3>
+                  <p class="dash-sub">Matrículas por mes (datos de ejemplo)</p>
+                  <div class="dash-bars">
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:38%"></div><span>Ene</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:52%"></div><span>Feb</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:46%"></div><span>Mar</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:64%"></div><span>Abr</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:72%"></div><span>May</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:86%"></div><span>Jun</span></div>
+                    <div class="dash-bar-col"><div class="dash-bar" style="height:100%"></div><span>Jul</span></div>
+                  </div>
+                </div>
+
+                <div class="dash-card">
+                  <h3>🎯 Metas del negocio</h3>
+                  <p class="dash-sub">Avance hacia los objetivos del año</p>
+                  <div class="dash-list">
+                    <div class="dash-list-item"><div class="row"><strong>Cursos vendidos</strong><span>86%</span></div><div class="progress"><i style="width:86%"></i></div></div>
+                    <div class="dash-list-item"><div class="row"><strong>Proyectos cerrados</strong><span>72%</span></div><div class="progress"><i style="width:72%"></i></div></div>
+                    <div class="dash-list-item"><div class="row"><strong>Nuevos clientes</strong><span>64%</span></div><div class="progress"><i style="width:64%"></i></div></div>
+                    <div class="dash-list-item"><div class="row"><strong>Conversión web</strong><span>48%</span></div><div class="progress"><i style="width:48%"></i></div></div>
+                  </div>
+                  <p class="dash-note">Datos demostrativos. Tu panel se personaliza con las métricas reales de tu negocio.</p>
+                </div>
+              </div>
+
+              <h2 style="font-size:1.4rem; margin-bottom:0.35rem;">Planes para vender en línea</h2>
+              <p style="color:var(--text-muted); margin-bottom:1.25rem;">Elige cómo quieres empezar a vender tus cursos y servicios.</p>
+              <div class="plans-grid">
+                <div class="plan-card">
+                  <h3>🚀 Presencia</h3>
+                  <div class="plan-price">S/ 690 <small>/ única vez</small></div>
+                  <ul><li>✔ Página web profesional responsive</li><li>✔ Catálogo de cursos y servicios</li><li>✔ Botón de WhatsApp y correo</li><li>✔ Diseño con tu logo y colores</li></ul>
+                  <button class="btn btn-outline" onclick="openModal('quoteModal')">Quiero este plan</button>
+                </div>
+                <div class="plan-card featured">
+                  <span class="plan-flag">MÁS POPULAR</span>
+                  <h3>💳 Venta online</h3>
+                  <div class="plan-price">S/ 1,290 <small>/ única vez</small></div>
+                  <ul><li>✔ Todo lo del plan Presencia</li><li>✔ Pasarela Yape, Plin, Culqi y PayPal</li><li>✔ Matrícula y pagos en línea</li><li>✔ Panel de ventas y reportes</li></ul>
+                  <button class="btn btn-primary" onclick="openEnrollModal('Plan Venta Online')">Quiero vender</button>
+                </div>
+                <div class="plan-card">
+                  <h3>🤖 Crecimiento IA</h3>
+                  <div class="plan-price">S/ 1,990 <small>/ única vez</small></div>
+                  <ul><li>✔ Todo lo del plan Venta online</li><li>✔ Chatbot y automatización</li><li>✔ SEO y analítica avanzada</li><li>✔ Soporte y mejoras 3 meses</li></ul>
+                  <button class="btn btn-outline" onclick="openModal('quoteModal')">Solicitar propuesta</button>
+                </div>
+              </div>
+
+              <div class="cta-banner">
+                <div><h3>¿Listo para vender por internet?</h3><p>Cuéntanos tu idea y te armamos una propuesta hoy mismo.</p></div>
+                <button class="btn btn-whatsapp" onclick="openModal('quoteModal')">💬 Quiero vender</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL 1: CURSOS -->
+          <section class="slide-panel" id="panel-1" aria-label="Cursos">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">🎓 Cursos <span>/ Catálogo 2026</span></div>
+                  <h1 class="panel-title">Programación e <span class="accent">Inteligencia Artificial</span></h1>
+                  <p class="panel-desc">Ruta de formación para los profesionales del futuro. Todos con certificado incluido y clases en vivo.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-primary" onclick="openEnrollModal('Curso de Programación / IA')">📝 Inscribirme</button>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/cursos.jpg" alt="Estudiantes aprendiendo programación en equipo">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">🎓 Cursos 2026</figcaption>
+                </figure>
+              </div>
+
+              <div class="courses-grid">
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🧩</span><span class="course-badge">Inicial · En vivo</span></div><h3>Fundamentos de Programación y Lógica</h3><p>Lógica, pseudocódigo, algoritmos y primeros programas.</p></div><div><div class="course-meta"><span class="course-duration">6 semanas</span><span class="course-price">S/ 120 · US$ 30</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Fundamentos de Programación y Lógica (S/ 120 | US$ 30)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🐍</span><span class="course-badge">Básico · En vivo</span></div><h3>Python desde Cero</h3><p>Sintaxis, estructuras de datos, funciones y proyectos reales.</p></div><div><div class="course-meta"><span class="course-duration">8 semanas</span><span class="course-price">S/ 180 · US$ 45</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Python desde Cero (S/ 180 | US$ 45)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🤖</span><span class="course-badge">Intermedio · IA</span></div><h3>Python para Inteligencia Artificial</h3><p>Machine Learning, APIs e IA generativa aplicada.</p></div><div><div class="course-meta"><span class="course-duration">10 semanas</span><span class="course-price">S/ 320 · US$ 80</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Python para Inteligencia Artificial (S/ 320 | US$ 80)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🌐</span><span class="course-badge">Básico–Intermedio</span></div><h3>Desarrollo Web Full Stack</h3><p>HTML5, CSS, JavaScript, PHP y MySQL.</p></div><div><div class="course-meta"><span class="course-duration">10 semanas</span><span class="course-price">S/ 280 · US$ 70</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Desarrollo Web Full Stack (S/ 280 | US$ 70)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🗄️</span><span class="course-badge">Básico · Híbrido</span></div><h3>Bases de Datos con SQL Server</h3><p>Modelado, consultas SQL, reportes y administración.</p></div><div><div class="course-meta"><span class="course-duration">6 semanas</span><span class="course-price">S/ 200 · US$ 50</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Bases de Datos con SQL Server (S/ 200 | US$ 50)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🖥️</span><span class="course-badge">Intermedio · .NET</span></div><h3>Programación con C# / .NET</h3><p>POO, Windows Forms, Web y APIs con .NET.</p></div><div><div class="course-meta"><span class="course-duration">8 semanas</span><span class="course-price">S/ 260 · US$ 65</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Programación con C# / .NET (S/ 260 | US$ 65)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">🔒</span><span class="course-badge">Intermedio · Híbrido</span></div><h3>Ciberseguridad para Desarrolladores</h3><p>Buenas prácticas y análisis de vulnerabilidades.</p></div><div><div class="course-meta"><span class="course-duration">6 semanas</span><span class="course-price">S/ 240 · US$ 60</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Ciberseguridad para Desarrolladores (S/ 240 | US$ 60)')">Matricúlate</button></div></article>
+
+                <article class="course-card"><div><div class="course-top"><span class="course-emoji">📊</span><span class="course-badge">Básico · Grabado</span></div><h3>Productividad con Microsoft 365</h3><p>Word, Excel, PowerPoint y herramientas en la nube.</p></div><div><div class="course-meta"><span class="course-duration">4 semanas</span><span class="course-price">S/ 100 · US$ 25</span></div><button class="btn btn-primary btn-sm" onclick="openEnrollModal('Productividad con Microsoft 365 (S/ 100 | US$ 25)')">Matricúlate</button></div></article>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL 2: PROYECTOS -->
+          <section class="slide-panel" id="panel-2" aria-label="Proyectos">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">🛠️ Proyectos <span>/ Soluciones a medida</span></div>
+                  <h1 class="panel-title">Asesoría y desarrollo de <span class="accent">software</span></h1>
+                  <p class="panel-desc">Más de 20 años desarrollando soluciones para empresas. Cuéntanos tu idea y recibe una propuesta sin compromiso.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-primary" onclick="openModal('quoteModal')">📋 Cotizar proyecto</button><a class="btn btn-outline" href="./proyectos/index.html">Explorar las demos</a><a class="btn btn-outline" href="https://verval.pages.dev/" target="_blank" rel="noopener">Abrir VERVAL ↗</a><a class="btn btn-outline" href="https://aguas-vivas.juliodiaz1167.workers.dev/" target="_blank" rel="noopener">Abrir Aguas Vivas ↗</a>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/proyectos.jpg" alt="Análisis de datos y desarrollo de software">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">🛠️ Proyectos a medida</figcaption>
+                </figure>
+              </div>
+
+              <div class="projects-grid">
+                <div class="project-card"><div class="icon">🛠️</div><h3>Sistemas a medida</h3><p>Sistemas en bases de datos y escritorio para tu negocio.</p></div>
+                <div class="project-card"><div class="icon">🌐</div><h3>Páginas web</h3><p>Sitios profesionales y tiendas en línea.</p></div>
+                <div class="project-card"><div class="icon">📱</div><h3>Aplicaciones móviles</h3><p>Apps para Android e iOS.</p></div>
+                <div class="project-card"><div class="icon">🧠</div><h3>Asesoría y consultoría TI</h3><p>Acompañamiento técnico y sistematización de procesos.</p></div>
+              </div>
+
+              <div class="cards-grid" style="margin-top:1.25rem;">
+                <div class="card"><span class="card-tag">Dos líneas de servicio</span><h3>🎓 Formación</h3><p>Clases en vivo y híbridas para dominar tecnologías del presente y futuro.</p><ul class="check-list"><li>✔ Clases en vivo por Google Meet</li><li>✔ Material y clases grabadas</li><li>✔ Evaluación y certificado</li></ul><button class="btn btn-primary btn-sm" onclick="goToSlide(2)">Ver cursos</button></div>
+                <div class="card"><span class="card-tag">Dos líneas de servicio</span><h3>🛠️ Proyectos</h3><p>Desarrollo con seguimiento cercano y sala exclusiva de reuniones.</p><ul class="check-list"><li>✔ Cotización sin compromiso</li><li>✔ Adelanto 50% · saldo al entregar</li><li>✔ Reuniones Meet de seguimiento</li></ul><button class="btn btn-outline btn-sm" onclick="openModal('quoteModal')">Solicitar cotización</button></div>
+              </div>
+
+              <div class="cta-banner">
+                <div><h3>¿Tienes un proyecto en mente?</h3><p>Completa el formulario y te respondemos el mismo día.</p></div>
+                <button class="btn btn-whatsapp" onclick="openModal('quoteModal')">💬 Enviar cotización</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL 3: AULA VIRTUAL -->
+          <section class="slide-panel" id="panel-3" aria-label="Aula Virtual">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">📹 Aula Virtual <span>/ Google Meet</span></div>
+                  <h1 class="panel-title">Conéctate a tu <span class="accent">clase o reunión</span></h1>
+                  <p class="panel-desc">Cuando confirmes tu matrícula o proyecto recibirás tu link. Pégalo aquí y te llevaremos directo a Meet. Las salas de clase y proyecto son independientes.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-outline" onclick="openModal('aulaModal')">💬 Solicitar mi link</button>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/aula.jpg" alt="Clase virtual y reunión por videollamada">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">📹 Aula virtual · Meet</figcaption>
+                </figure>
+              </div>
+
+              <div class="meet-grid">
+                <div class="meet-card">
+                  <h3>🎓 Aula de clases</h3>
+                  <p>Pega el link de Google Meet de tu curso y haz clic en "Unirme a la clase". Se abrirá en una pestaña nueva.</p>
+                  <div class="meet-input-group">
+                    <input type="url" id="classMeetUrl" placeholder="https://meet.google.com/xxx-xxxx-xxx">
+                    <button class="btn btn-primary" onclick="joinMeet('classMeetUrl')">Unirme a la clase</button>
+                  </div>
+                </div>
+                <div class="meet-card">
+                  <h3>🛠️ Reunión de proyecto</h3>
+                  <p>Pega el link de Google Meet de tu reunión de seguimiento y haz clic en "Unirme a la reunión".</p>
+                  <div class="meet-input-group">
+                    <input type="url" id="projectMeetUrl" placeholder="https://meet.google.com/xxx-xxxx-xxx">
+                    <button class="btn btn-outline" onclick="joinMeet('projectMeetUrl')">Unirme a la reunión</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-banner">
+                <div><h3>¿Aún no tienes tu link?</h3><p>Confirma tu matrícula o solicita tu reunión por WhatsApp y te lo enviamos.</p></div>
+                <button class="btn btn-primary" onclick="openEnrollModal('Curso de Programación / IA')">Matricularme</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL 4: NOSOTROS -->
+          <section class="slide-panel" id="panel-4" aria-label="Nosotros">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">🏢 Nosotros <span>/ ADV &amp; Informática E.I.R.L.</span></div>
+                  <h1 class="panel-title">Experiencia que <span class="accent">impulsa tu futuro</span></h1>
+                  <p class="panel-desc">Capacitación y desarrollo de software con más de 20 años en el mercado, atendiendo Perú y EE. UU.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-outline" onclick="goToSlide(6)">✉️ Contáctanos</button>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/nosotros.jpg" alt="Equipo de trabajo de ADV Informática">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">🏢 ADV &amp; Informática E.I.R.L.</figcaption>
+                </figure>
+              </div>
+
+              <div class="about-grid">
+                <div class="about-card">
+                  <h3>🎯 Misión</h3>
+                  <p>Capacitar y empoderar a individuos y empresas a través de la tecnología y la educación, ofreciendo cursos prácticos y relevantes en programación, desarrollo web e inteligencia artificial para el mundo digital en constante evolución.</p>
+                </div>
+                <div class="about-card">
+                  <h3>🔭 Visión</h3>
+                  <p>Ser reconocidos por la excelencia en la educación y la capacitación tecnológica, contribuyendo al desarrollo y la innovación en todos los sectores e impulsando el progreso de quienes servimos.</p>
+                </div>
+                <div class="about-card">
+                  <h3>🤝 Valores</h3>
+                  <p>Calidad, cercanía, compromiso y actualización constante. Acompañamos a cada estudiante y cliente con soluciones reales y seguimiento personalizado.</p>
+                </div>
+              </div>
+
+              <h2 style="font-size:1.5rem; margin-bottom:0.35rem;">Lo que dicen nuestros estudiantes y clientes</h2>
+              <p style="color:var(--text-muted); margin-bottom:1.25rem;">Testimonios reales de quienes confiaron en nosotros.</p>
+              <div class="testimonials-grid">
+                <blockquote class="testimonial-card"><p>"El curso de Python para IA cambió mi forma de trabajar. Clases en vivo muy prácticas y con casos reales."</p><cite>— C. M., analista de datos</cite></blockquote>
+                <blockquote class="testimonial-card"><p>"Nos desarrollaron el sistema de ventas de la empresa. El seguimiento por videollamada fue excelente."</p><cite>— R. V., gerente comercial</cite></blockquote>
+                <blockquote class="testimonial-card"><p>"Empecé de cero en programación y hoy desarrollo mis propias páginas web. Muy recomendados."</p><cite>— L. S., estudiante</cite></blockquote>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL 5: CONTACTO -->
+          <section class="slide-panel" id="panel-5" aria-label="Contacto">
+            <div class="watermark" aria-hidden="true"></div>
+            <div class="panel-inner">
+              <div class="panel-top">
+                <div class="panel-head-copy">
+                  <div class="panel-breadcrumb">✉️ Contacto <span>/ Hablemos</span></div>
+                  <h1 class="panel-title">¿Tienes dudas o un <span class="accent">proyecto</span>?</h1>
+                  <p class="panel-desc">Escríbenos por WhatsApp o completa el formulario. Te respondemos el mismo día.</p>
+                  <div class="panel-actions">
+                    <button class="btn btn-primary" onclick="openModal('contactModal')">📝 Abrir formulario</button>
+                  </div>
+                </div>
+                <figure class="panel-visual">
+                  <img src="img/contacto.jpg" alt="Atención al cliente y comunicación por internet">
+                  <span class="shine" aria-hidden="true"></span>
+                  <figcaption class="panel-visual-badge">✉️ Hablemos hoy</figcaption>
+                </figure>
+              </div>
+
+              <div class="contact-grid">
+                <div class="contact-info">
+                  <div class="contact-item"><strong>💬 WhatsApp Perú</strong><a href="https://wa.me/51908644688" target="_blank" rel="noopener">+51 908 644 688</a></div>
+                  <div class="contact-item"><strong>💬 WhatsApp EE. UU.</strong><a href="https://wa.me/17023726855" target="_blank" rel="noopener">+1 702 372 6855</a></div>
+                  <div class="contact-item"><strong>✉️ Correo</strong><a href="mailto:contacto@advinformaticaperu.com">contacto@advinformaticaperu.com</a></div>
+                  <div class="contact-item"><strong>💳 Medios de pago</strong><span>Yape y Plin (Perú, S/) · Culqi (tarjeta) · PayPal (USD)</span></div>
+                  <div class="contact-item"><strong>📺 Síguenos</strong><span>YouTube · Facebook</span></div>
+                  <div class="cta-banner" style="margin-top:0.5rem;">
+                    <div><h3>Respuesta rápida</h3><p>Atendemos por WhatsApp.</p></div>
+                    <a class="btn btn-whatsapp" href="https://wa.me/51908644688?text=Hola%20ADV%20%26%20Inform%C3%A1tica,%20necesito%20ayuda" target="_blank" rel="noopener">Abrir WhatsApp</a>
+                  </div>
+                </div>
+
+                <form class="form-card" onsubmit="sendContactWhatsApp(event)">
+                  <h3 style="margin-bottom:0.35rem;">Envíanos un mensaje</h3>
+                  <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:1.1rem;">Te responderemos por WhatsApp o correo.</p>
+                  <div class="form-group"><label for="cName">Nombre</label><input type="text" id="cName" required placeholder="Tu nombre completo"></div>
+                  <div class="form-group"><label for="cEmail">Correo</label><input type="email" id="cEmail" required placeholder="tu@correo.com"></div>
+                  <div class="form-group"><label for="cMessage">Mensaje</label><textarea id="cMessage" rows="4" required placeholder="Cuéntanos en qué curso o proyecto estás interesado..."></textarea></div>
+                  <button type="submit" class="btn btn-whatsapp" style="width:100%;">Enviar por WhatsApp</button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <footer style="padding: 1.5rem 1.5rem 2rem; border-top:1px solid var(--border); color:var(--text-muted); font-size:0.84rem; text-align:center;">
+        © 2026 ADV &amp; Informática E.I.R.L. · Formación en Programación e IA · Proyectos a medida · Perú y EE. UU.
+      </footer>
+    </main>
+  </div>
+
+  <!-- BOTÓN FLOTANTE: ABRIR FORMULARIOS RÁPIDOS -->
+  <button class="form-launch" onclick="openFormMenu()" aria-label="Abrir formularios rápidos">📝 Formularios</button>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/51908644688?text=Hola%20ADV%20%26%20Inform%C3%A1tica,%20necesito%20ayuda" class="wa-float" target="_blank" rel="noopener" id="waFloat">
+    ¿Necesitas ayuda? 💬
+  </a>
+
+  <!-- MODAL MATRÍCULA -->
+  <div id="enrollModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Formulario de matrícula">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3>Matrícula / Inscripción</h3>
+          <small>Curso: <span id="selectedCourseTitle" style="color: var(--accent); font-weight:600;">Curso</span></small>
+        </div>
+        <button class="modal-close" onclick="closeModal('enrollModal')" aria-label="Cerrar">×</button>
+      </div>
+      <form onsubmit="confirmEnrollmentWA(event)">
+        <div class="form-group"><label>Tu nombre</label><input type="text" id="mName" required placeholder="Nombre y apellido"></div>
+        <div class="form-group"><label>Tu correo</label><input type="email" id="mEmail" required placeholder="correo@ejemplo.com"></div>
+        <div class="form-group"><label>Tu WhatsApp</label><input type="tel" id="mPhone" required placeholder="+51 999 999 999"></div>
+        <div class="form-group"><label>País</label>
+          <select id="mCountry" onchange="togglePaymentInfo()">
+            <option value="Perú">Perú</option>
+            <option value="Estados Unidos">Estados Unidos</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </div>
+        <p id="payNote" style="font-size: 0.86rem; color: var(--text-muted); margin-bottom:0.75rem;">Paga con Yape, Plin o tarjeta (Culqi) en soles y confirma tu matrícula por WhatsApp.</p>
+        <p class="pay-label">Elige tu medio de pago</p>
+        <div class="pay-buttons pay-buttons-3" id="peruPayMethods">
+          <button type="button" class="btn btn-yape btn-sm" onclick="selectYapePlin('Yape')" aria-label="Pagar con Yape">🟣 Yape</button>
+          <button type="button" class="btn btn-plin btn-sm" onclick="selectYapePlin('Plin')" aria-label="Pagar con Plin">🟢 Plin</button>
+          <button type="button" class="btn btn-culqi btn-sm" onclick="alert('Conecta aquí tu Checkout de Culqi (Public Key).')" aria-label="Pagar con tarjeta vía Culqi">💳 Culqi</button>
+        </div>
+        <div class="pay-buttons" id="intlPayMethods" style="display:none;">
+          <button type="button" class="btn btn-paypal" onclick="alert('Conecta aquí tu enlace o SDK de PayPal.')">💳 Pagar con PayPal</button>
+        </div>
+        <div class="pay-info" id="yapePlinInfo">
+          <p><strong id="payMethodTitle">Yape / Plin</strong> · Perú (S/)</p>
+          <p>Paga al <strong>+51 908 644 688</strong> a nombre de <strong>ADV &amp; Informática E.I.R.L.</strong> y guarda tu comprobante.</p>
+          <div class="pay-info-actions">
+            <button type="button" class="btn btn-outline btn-sm" onclick="copyPayNumber(this)">📋 Copiar número</button>
+            <button type="button" class="btn btn-whatsapp btn-sm" onclick="sendPaymentProof()">📲 Enviar comprobante</button>
+          </div>
+          <p style="margin-top:0.55rem;">Si necesitas el QR, te lo enviamos por WhatsApp. Tu matrícula se activa al validar el pago.</p>
+        </div>
+        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Confirmar matrícula por WhatsApp</button>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.75rem;">Recibirás el link de tu aula al confirmar tu pago.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL COTIZACIÓN -->
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Formulario de cotización">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3>Solicitar cotización</h3>
+          <small>Cuéntanos tu proyecto y te enviamos una propuesta sin compromiso.</small>
+        </div>
+        <button class="modal-close" onclick="closeModal('quoteModal')" aria-label="Cerrar">×</button>
+      </div>
+      <form onsubmit="sendQuoteWA(event)">
+        <div class="form-group"><label>Tipo de servicio</label>
+          <select id="qType">
+            <option>Sistema a medida</option>
+            <option>Página web</option>
+            <option>Aplicación móvil</option>
+            <option>Asesoría / consultoría TI</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Descripción del proyecto</label><textarea id="qDesc" rows="3" required placeholder="Describe brevemente qué necesitas..."></textarea></div>
+        <div class="form-group"><label>Plazo deseado (opcional)</label><input type="text" id="qTimeline" placeholder="Ej. 3 semanas, 1 mes..."></div>
+        <div class="form-group"><label>Tu nombre</label><input type="text" id="qName" required></div>
+        <div class="form-group"><label>Tu correo</label><input type="email" id="qEmail" required></div>
+        <div class="form-group"><label>Tu WhatsApp</label><input type="tel" id="qPhone" required></div>
+        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Enviar cotización por WhatsApp</button>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.65rem;">Te responderemos con una propuesta y los siguientes pasos.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL AULA VIRTUAL -->
+  <div id="aulaModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Formulario aula virtual">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3>Aula Virtual / Solicitar link</h3>
+          <small>Solicita tu link de clase o reunión de proyecto por WhatsApp.</small>
+        </div>
+        <button class="modal-close" onclick="closeModal('aulaModal')" aria-label="Cerrar">×</button>
+      </div>
+      <form onsubmit="sendAulaWA(event)">
+        <div class="form-group"><label>Nombre</label><input type="text" id="aName" required placeholder="Tu nombre"></div>
+        <div class="form-group"><label>Correo</label><input type="email" id="aEmail" required placeholder="tu@correo.com"></div>
+        <div class="form-group"><label>Tipo</label>
+          <select id="aType">
+            <option>Clase (curso)</option>
+            <option>Reunión de proyecto</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Curso o proyecto</label><input type="text" id="aCourse" required placeholder="Ej. Python desde Cero / Sistema de ventas"></div>
+        <div class="form-group"><label>Mensaje (opcional)</label><textarea id="aMsg" rows="3" placeholder="Horario preferido, duda, etc."></textarea></div>
+        <button type="submit" class="btn btn-whatsapp" style="width:100%;">Solicitar link por WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL CONTACTO RÁPIDO -->
+  <div id="contactModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Formulario de contacto">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3>Consulta rápida</h3>
+          <small>Envíanos tu consulta y te respondemos por WhatsApp.</small>
+        </div>
+        <button class="modal-close" onclick="closeModal('contactModal')" aria-label="Cerrar">×</button>
+      </div>
+      <form onsubmit="sendQuickContactWA(event)">
+        <div class="form-group"><label>Nombre</label><input type="text" id="qcName" required placeholder="Tu nombre"></div>
+        <div class="form-group"><label>Correo</label><input type="email" id="qcEmail" required placeholder="tu@correo.com"></div>
+        <div class="form-group"><label>Interés</label>
+          <select id="qcInterest">
+            <option>Información de cursos</option>
+            <option>Matrícula</option>
+            <option>Cotización de proyecto</option>
+            <option>Aula virtual / link de Meet</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Mensaje</label><textarea id="qcMessage" rows="4" required placeholder="Escribe tu consulta..."></textarea></div>
+        <button type="submit" class="btn btn-whatsapp" style="width:100%;">Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL ELEGIR WHATSAPP -->
+  <div id="whatsappModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Elegir WhatsApp">
+    <div class="modal" style="max-width:420px;">
+      <div class="modal-header">
+        <div>
+          <h3>Elige tu WhatsApp</h3>
+          <small>Selecciona el número según tu ubicación.</small>
+        </div>
+        <button class="modal-close" onclick="closeModal('whatsappModal')" aria-label="Cerrar">×</button>
+      </div>
+      <div style="display:grid; gap:0.85rem;">
+        <a class="btn btn-whatsapp" href="https://wa.me/51908644688?text=Hola%20ADV%20%26%20Inform%C3%A1tica,%20necesito%20ayuda" target="_blank" rel="noopener" style="text-decoration:none;">💬 WhatsApp Perú (+51 908 644 688)</a>
+        <a class="btn btn-outline" href="https://wa.me/17023726855?text=Hola%20ADV%20%26%20Inform%C3%A1tica,%20necesito%20ayuda" target="_blank" rel="noopener" style="text-decoration:none; border-color: rgba(37,211,102,0.35);">💬 WhatsApp EE. UU. (+1 702 372 6855)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL TÉRMINOS -->
+  <div id="termsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Términos y condiciones">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Términos y Condiciones</h3>
+        <button class="modal-close" onclick="closeModal('termsModal')" aria-label="Cerrar">×</button>
+      </div>
+      <p style="color: var(--text-muted); font-size: 0.93rem; line-height:1.7;">
+        La matrícula se confirma tras el pago. El aula y los links de clase se activan al confirmarse la matrícula. Los proyectos inician con un adelanto del 50% y se entregan contra el saldo. Los precios y horarios pueden actualizarse; se confirmarán antes de la inscripción.
+      </p>
+    </div>
+  </div>
+
+  <!-- MODAL PRIVACIDAD -->
+  <div id="privacyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Política de privacidad">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Política de Privacidad</h3>
+        <button class="modal-close" onclick="closeModal('privacyModal')" aria-label="Cerrar">×</button>
+      </div>
+      <p style="color: var(--text-muted); font-size: 0.93rem; line-height:1.7;">
+        Tus datos se usan únicamente para gestionar matrículas, cotizaciones y notificaciones. No compartimos tu información con terceros. Puedes solicitar la actualización o eliminación de tus datos escribiendo a <a href="mailto:contacto@advinformaticaperu.com" style="color:var(--accent);">contacto@advinformaticaperu.com</a>.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // ==========================
+    // NAVEGACIÓN POR SLIDES (derecha/izquierda)
+    // ==========================
+    let currentSlide = 0;
+    const totalSlides = 7;
+    let selectedPayMethod = '';
+    const track = document.getElementById('slideTrack');
+    const panels = Array.from(document.querySelectorAll('.slide-panel'));
+    const menuItems = Array.from(document.querySelectorAll('.menu-item[data-slide]'));
+
+    function goToSlide(index) {
+      if (index < 0 || index >= totalSlides) return;
+      const previous = currentSlide;
+      currentSlide = index;
+
+      // Desplazamiento visual izquierda/derecha
+      track.style.transform = `translateX(-${index * 100}%)`;
+
+      panels.forEach((panel, i) => {
+        panel.classList.toggle('active', i === index);
+        // subtle direction hint for accessibility/semantics
+        panel.setAttribute('aria-hidden', i === index ? 'false' : 'true');
+      });
+
+      menuItems.forEach((btn) => {
+        const isActive = Number(btn.dataset.slide) === index;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-current', isActive ? 'true' : 'false');
+      });
+
+      // Cerrar menú en móvil al seleccionar
+      if (window.innerWidth <= 1024) toggleMenu(false);
+
+      // Llevar al inicio del panel suavemente
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      // Actualizar hash para compartir/enlace
+      const names = ['inicio','dashboard','cursos','proyectos','aula-virtual','nosotros','contacto'];
+      try {
+        const nextUrl = new URL(window.location.href);
+        nextUrl.hash = names[index];
+        history.replaceState(null, '', nextUrl.href);
+      } catch (e) {}
+    }
+
+    function toggleMenu(force) {
+      const menu = document.getElementById('sideMenu');
+      const backdrop = document.getElementById('menuBackdrop');
+      const toggle = document.getElementById('menuToggle');
+      const isOpen = typeof force === 'boolean' ? force : !menu.classList.contains('open');
+      menu.classList.toggle('open', isOpen);
+      backdrop.classList.toggle('show', isOpen);
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      if (isOpen) closeFormMenu();
+    }
+
+    // ==========================
+    // MENÚ DERECHO DE FORMULARIOS RÁPIDOS
+    // ==========================
+    function openFormMenu() {
+      toggleMenu(false);
+      const menu = document.getElementById('formMenu');
+      const backdrop = document.getElementById('formMenuBackdrop');
+      if (!menu) return;
+      menu.classList.add('open');
+      backdrop.classList.add('show');
+      menu.setAttribute('aria-hidden', 'false');
+    }
+    function closeFormMenu() {
+      const menu = document.getElementById('formMenu');
+      const backdrop = document.getElementById('formMenuBackdrop');
+      if (!menu) return;
+      menu.classList.remove('open');
+      backdrop.classList.remove('show');
+      menu.setAttribute('aria-hidden', 'true');
+    }
+    function chooseForm(type) {
+      const actions = {
+        enroll: () => openEnrollModal('Curso de Programación / IA'),
+        quote: () => openModal('quoteModal'),
+        aula: () => openModal('aulaModal'),
+        contact: () => openModal('contactModal'),
+        terms: () => openModal('termsModal'),
+        privacy: () => openModal('privacyModal'),
+        whatsapp: () => openModal('whatsappModal')
+      };
+      const action = actions[type];
+      closeFormMenu();
+      if (action) setTimeout(action, 180);
+    }
+
+    // Navegación con teclado (izquierda/derecha)
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (['INPUT','TEXTAREA','SELECT'].includes(tag)) return;
+      if (document.querySelector('.modal-backdrop.active')) {
+        if (e.key === 'Escape') closeAllModals();
+        return;
+      }
+      const formMenu = document.getElementById('formMenu');
+      if (formMenu && formMenu.classList.contains('open')) {
+        if (e.key === 'Escape') closeFormMenu();
+        return;
+      }
+      if (e.key === 'ArrowRight') goToSlide(Math.min(totalSlides - 1, currentSlide + 1));
+      if (e.key === 'ArrowLeft') goToSlide(Math.max(0, currentSlide - 1));
+    });
+
+    // Deep-link por hash
+    function applyHash() {
+      const map = { 'inicio':0, 'dashboard':1, 'cursos':2, 'proyectos':3, 'aula-virtual':4, 'nosotros':5, 'contacto':6 };
+      const hash = (location.hash || '').replace('#','').toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(map, hash)) {
+        goToSlide(map[hash]);
+      } else {
+        goToSlide(0);
+      }
+    }
+    window.addEventListener('hashchange', applyHash);
+
+    // ==========================
+    // MODALES
+    // ==========================
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.add('active');
+    }
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('active');
+    }
+    function closeAllModals() {
+      document.querySelectorAll('.modal-backdrop.active').forEach(m => m.classList.remove('active'));
+    }
+    // Cerrar al hacer clic fuera del modal
+    document.querySelectorAll('.modal-backdrop').forEach(backdrop => {
+      backdrop.addEventListener('click', (e) => {
+        if (e.target === backdrop) backdrop.classList.remove('active');
+      });
+    });
+
+    function openEnrollModal(courseTitle) {
+      document.getElementById('selectedCourseTitle').textContent = courseTitle;
+      hideYapePlin();
+      togglePaymentInfo();
+      openModal('enrollModal');
+    }
+
+    function togglePaymentInfo() {
+      const countryEl = document.getElementById('mCountry');
+      if (!countryEl) return;
+      const country = countryEl.value;
+      const isPeru = country === 'Perú';
+      const note = document.getElementById('payNote');
+      const peruMethods = document.getElementById('peruPayMethods');
+      const intlMethods = document.getElementById('intlPayMethods');
+
+      if (peruMethods) peruMethods.style.display = isPeru ? 'grid' : 'none';
+      if (intlMethods) intlMethods.style.display = isPeru ? 'grid' : 'none';
+      if (!isPeru) hideYapePlin();
+
+      if (note) {
+        note.textContent = isPeru
+          ? 'Paga con Yape, Plin o tarjeta (Culqi) en soles y confirma tu matrícula por WhatsApp.'
+          : 'Paga con PayPal en dólares y confirma tu matrícula por WhatsApp.';
+      }
+    }
+
+    function selectYapePlin(method) {
+      selectedPayMethod = method;
+      const title = document.getElementById('payMethodTitle');
+      const info = document.getElementById('yapePlinInfo');
+      if (title) title.textContent = method;
+      if (info) info.classList.add('show');
+    }
+
+    function hideYapePlin() {
+      selectedPayMethod = '';
+      const info = document.getElementById('yapePlinInfo');
+      if (info) info.classList.remove('show');
+    }
+
+    function copyPayNumber(btn) {
+      const number = '+51 908 644 688';
+      const done = () => {
+        if (!btn) return;
+        if (!btn.dataset.originalLabel) btn.dataset.originalLabel = btn.textContent;
+        btn.textContent = '✅ Copiado';
+        setTimeout(() => { btn.textContent = btn.dataset.originalLabel; }, 1600);
+      };
+      const fallback = () => {
+        const ta = document.createElement('textarea');
+        ta.value = number;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (err) {}
+        document.body.removeChild(ta);
+        done();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(number).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    }
+
+    function sendPaymentProof() {
+      const courseEl = document.getElementById('selectedCourseTitle');
+      const nameEl = document.getElementById('mName');
+      const phoneEl = document.getElementById('mPhone');
+      const course = courseEl ? courseEl.textContent.trim() : 'Curso de Programación / IA';
+      const method = selectedPayMethod || 'Yape / Plin';
+      let msg = `Hola ADV & Informática 👋\nAcabo de pagar con ${method} por: ${course}.`;
+      if (nameEl && nameEl.value.trim()) msg += `\nNombre: ${nameEl.value.trim()}`;
+      if (phoneEl && phoneEl.value.trim()) msg += `\nWhatsApp: ${phoneEl.value.trim()}`;
+      msg += '\nAdjunto mi comprobante para confirmar mi matrícula.';
+      window.open('https://wa.me/51908644688?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    }
+
+    // ==========================
+    // ACCIONES
+    // ==========================
+    function joinMeet(inputId) {
+      const url = document.getElementById(inputId).value.trim();
+      if (!url.startsWith('https://meet.google.com/')) {
+        alert('Por favor pega un enlace válido de Google Meet (https://meet.google.com/...)');
+        return;
+      }
+      window.open(url, '_blank', 'noopener');
+    }
+
+    function sendAulaWA(e) {
+      e.preventDefault();
+      const name = document.getElementById('aName').value.trim();
+      const email = document.getElementById('aEmail').value.trim();
+      const type = document.getElementById('aType').value;
+      const course = document.getElementById('aCourse').value.trim();
+      const msg = document.getElementById('aMsg').value.trim() || 'N/A';
+      const text = `Hola ADV & Informática, solicito link de aula virtual:
+• Nombre: ${name}
+• Correo: ${email}
+• Tipo: ${type}
+• Curso/Proyecto: ${course}
+• Mensaje: ${msg}`;
+      window.open(`https://wa.me/51908644688?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      closeModal('aulaModal');
+    }
+
+    function sendContactWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const email = document.getElementById('cEmail').value.trim();
+      const msg = document.getElementById('cMessage').value.trim();
+      const text = `Hola ADV & Informática, soy ${name} (${email}). Consulta: ${msg}`;
+      window.open(`https://wa.me/51908644688?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    }
+
+    function sendQuickContactWA(e) {
+      e.preventDefault();
+      const name = document.getElementById('qcName').value.trim();
+      const email = document.getElementById('qcEmail').value.trim();
+      const interest = document.getElementById('qcInterest').value;
+      const msg = document.getElementById('qcMessage').value.trim();
+      const text = `Hola ADV & Informática, soy ${name} (${email}).
+• Interés: ${interest}
+• Consulta: ${msg}`;
+      window.open(`https://wa.me/51908644688?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      closeModal('contactModal');
+    }
+
+    function confirmEnrollmentWA(e) {
+      e.preventDefault();
+      const course = document.getElementById('selectedCourseTitle').textContent;
+      const name = document.getElementById('mName').value.trim();
+      const email = document.getElementById('mEmail').value.trim();
+      const phone = document.getElementById('mPhone').value.trim();
+      const country = document.getElementById('mCountry').value;
+      const phoneTarget = country === 'Estados Unidos' ? '17023726855' : '51908644688';
+      const text = `Hola ADV & Informática, quiero confirmar mi matrícula:
+• Curso: ${course}
+• Nombre: ${name}
+• Correo: ${email}
+• WhatsApp: ${phone}
+• País: ${country}`;
+      window.open(`https://wa.me/${phoneTarget}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    }
+
+    function sendQuoteWA(e) {
+      e.preventDefault();
+      const type = document.getElementById('qType').value;
+      const desc = document.getElementById('qDesc').value.trim();
+      const timeline = document.getElementById('qTimeline').value.trim() || 'Por definir';
+      const name = document.getElementById('qName').value.trim();
+      const email = document.getElementById('qEmail').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
+      const text = `Hola ADV & Informática, solicito cotización:
+• Servicio: ${type}
+• Proyecto: ${desc}
+• Plazo: ${timeline}
+• Nombre: ${name}
+• Correo: ${email}
+• WhatsApp: ${phone}`;
+      window.open(`https://wa.me/51908644688?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    }
+
+    // ==========================
+    // TEMAS DE COLOR
+    // ==========================
+    const THEME_KEY = 'adv-theme';
+    const THEMES = ['negro', 'marino', 'cielo', 'blanco'];
+    function setTheme(theme, persist = true) {
+      if (!THEMES.includes(theme)) theme = 'negro';
+      document.documentElement.setAttribute('data-theme', theme);
+      document.querySelectorAll('[data-theme-option]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.themeOption === theme);
+      });
+      if (persist) { try { localStorage.setItem(THEME_KEY, theme); } catch (e) {} }
+    }
+    function initTheme() {
+      const params = new URLSearchParams(location.search);
+      let theme = params.get('tema');
+      if (!THEMES.includes(theme)) {
+        try { theme = localStorage.getItem(THEME_KEY); } catch (e) {}
+      }
+      setTheme(THEMES.includes(theme) ? theme : 'cielo', false);
+    }
+
+    // Inicializar
+    initTheme();
+    applyHash();
+  </script>
+</body>
+</html>
